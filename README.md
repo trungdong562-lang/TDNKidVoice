@@ -23,3 +23,7 @@ File .vst3 nằm trong `build/TDNKidVoice_artefacts/`.
 
 ## Thư mục optional_ai
 Khung chạy model AI (ONNX) viết trước đó, hiện không nằm trong bản build.
+
+## Build tự động trên GitHub
+Đẩy mã lên GitHub, vào tab **Actions**, chạy workflow **Build VST3**. Xong thì tải file `.vst3`
+ở mục **Artifacts** cuối trang (có bản Windows và macOS).
