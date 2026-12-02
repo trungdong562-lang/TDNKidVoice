@@ -1,4 +1,4 @@
-name: Build VST3
+.github/workflows/: Build VST3
 
 on:
   push:
